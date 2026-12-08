@@ -1,8 +1,6 @@
 'use strict';
-let content, padding, border;
  function getElementWidth (content, padding, border){
-    let totalWidth;
-    totalWidth=content + padding*2 + border*2;
+    const totalWidth=content + padding*2 + border*2;
     return Number(totalWidth);
  }
 console.log(getElementWidth(50, 8, 4)); // 74
